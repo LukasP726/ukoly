@@ -1,0 +1,7 @@
+Dobrý večer, bonusový úkol do neděle je tentokrát na souborové streamy.
+Základ je na home: https://home.zcu.cz/~ublm/files/cpp/05/05.zip
+
+Implementujte minimalistický CSV parser a pak si vyberte formát SVG nebo PPM
+(pro oboje v kostře jsou třídy) a jeden z nich částečně pahýlovitě implementujte,
+pro tento bonus stačí pouze jednoduché formátování stringů (netřeba stromová abstrakce SVG,
+ani nic podobného).

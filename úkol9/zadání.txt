@@ -1,0 +1,8 @@
+Hezký večer, jen shrnu bonusový úkol do neděle:
+
+Vytvořte C++ modul (ve smyslu C++20 modulů, tj. cppm/ixx + cpp), který implementuje a exportuje následující funkce:
+
+1) Find_Files_With_Extension(cesta k adresari, extension) - v zadaném adresáři prohledá soubory (nerekurzivně) a vrátí std::vector nalezených souborů, které mají danou příponu
+2) Find_Files_Containing(cesta k adresari, regex) - v zadaném adresáři prohledá soubory (nerekurzivně) a vrátí std::vector nalezených souborů, jejichž název matchuje daný regex
+
+V main funkci vhodně volejte a vypisujte nalezené soubory. Cesty vložte nějaké dummy, nahradím si je vlastní.

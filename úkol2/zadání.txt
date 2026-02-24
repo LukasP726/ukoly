@@ -1,0 +1,7 @@
+Dobrý večer, jen duplikuji zadání bonusové úlohy:
+Vytvořte RAII obal nad souborem z čistého C -
+doplňte kostru, kterou naleznete u mě na home: https://home.zcu.cz/~ublm/files/cpp/02/cv02.cpp
+Následujte instrukce, které v souboru jsou vepsané formou komentářů.
+a jen znovu zmíním: teď není žádoucí používat souborové streamy z C++,
+skutečně po vás chci, abyste implementovali "bezpečný" wrapper nad FILE*, fopen, fclose,
+... dle zvyklostí představených na přednášce.

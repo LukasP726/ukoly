@@ -1,0 +1,11 @@
+"C:\Program Files\JetBrains\CLion 2025.2.2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Program Files/JetBrains/CLion 2025.2.2/bin/ninja/win/x64/ninja.exe" -G Ninja -S D:\FAV\1\1\CPP\úkol9 -B D:\FAV\1\1\CPP\úkol9\cmake-build-debug
+-- Configuring done (0.2s)
+CMake Error in CMakeLists.txt:
+  The target named "filesystem_utils" has C++ sources that may use modules,
+  but the compiler does not provide a way to discover the import graph
+  dependencies.  See the cmake-cxxmodules(7) manual for details.  Use the
+  CMAKE_CXX_SCAN_FOR_MODULES variable to enable or disable scanning.
+
+
+-- Generating done (0.0s)
+CMake Generate step failed.  Build files cannot be regenerated correctly.

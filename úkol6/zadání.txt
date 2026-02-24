@@ -1,0 +1,29 @@
+Dobrý den,
+bonusový úkol do neděle je následující:
+
+1) vytvořit třídu SquareMatrix, která reprezentuje čtvercovou matici; ta je šablonová, parametrizovaná datovým typem a dimenzí. Implementujte ji nějaký způsob, jak ji naplnit prvky a vypsat, abychom viděli výsledky.
+Jde tedy udělat:
+SquareMatrix<double, 2> matice;
+
+2) třída SquareMatrix implementuje move sémantiku (můžete i copy, ale stačí mi move)
+Jde tedy udělat:
+SquareMatrix<double, 2> jinaMatice(std::move(matice));
+
+3) implementujte operátor * pro násobení matic
+Jde tedy udělat:
+SquareMatrix<double, 2> a;
+SquareMatrix<double, 2> b;
+
+// naplnění
+
+auto c = a * b;
+Co se týče toho způsobu, jak naplnit matici a vypsat ji, stačí mi klidně, když uděláte předvyplnění nějakými čísly (třeba v konstruktoru parametr "prefill"), nebo náhodnými čísly, to už je jedno - podstatou je, aby v matici něco bylo a demonstrovalo to, že to funguje.
+
+Totéž ten výpis - stačí mi, když budete mít třeba metodu Print, která vypíše obsah na konzoli např.
+
+SquareMatrix<double, 2> a(42);
+a.Print();
+
+
+42 42
+42 42

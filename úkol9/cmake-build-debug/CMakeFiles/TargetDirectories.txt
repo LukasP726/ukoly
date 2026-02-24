@@ -1,0 +1,4 @@
+D:/FAV/1/1/CPP/úkol9/cmake-build-debug/CMakeFiles/filesystem_utils.dir
+D:/FAV/1/1/CPP/úkol9/cmake-build-debug/CMakeFiles/main.dir
+D:/FAV/1/1/CPP/úkol9/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/FAV/1/1/CPP/úkol9/cmake-build-debug/CMakeFiles/rebuild_cache.dir

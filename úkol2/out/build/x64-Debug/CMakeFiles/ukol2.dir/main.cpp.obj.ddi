@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "CMakeFiles\\ukol2.dir\\main.cpp.obj",
+            "outputs": [
+                "D:\\FAV\\1\\1\\CPP\\úkol2\\out\\build\\x64-Debug\\vc140.pdb",
+                "CMakeFiles\\ukol2.dir\\main.cpp.obj.ddi"
+            ],
+            "requires": []
+        }
+    ]
+}

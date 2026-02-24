@@ -1,0 +1,32 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/filesystem_utils.dir/filesystem_utils.ixx.obj" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "cxx_modules",
+			"relative-directory" : "",
+			"source" : "D:/FAV/1/1/CPP/\u00fakol9/filesystem_utils.ixx",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "D:/FAV/1/1/CPP/\u00fakol9/cmake-build-debug",
+	"dir-cur-src" : "D:/FAV/1/1/CPP/\u00fakol9",
+	"dir-top-bld" : "D:/FAV/1/1/CPP/\u00fakol9/cmake-build-debug",
+	"dir-top-src" : "D:/FAV/1/1/CPP/\u00fakol9",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "D:/FAV/1/1/CPP/\u00fakol9/cmake-build-debug/CMakeFiles/filesystem_utils.dir",
+	"sources" : {}
+}

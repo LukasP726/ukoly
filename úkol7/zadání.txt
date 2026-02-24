@@ -1,0 +1,14 @@
+Dobrý den, bonusový úkol do neděle je tentokrát čistě na variadické šablony. Vaším úkolem bude napsat dvě funkce:
+1) funkce pro nalezení prvku ve více kontejnerech
+např. bool Any_Of_Contains(<neco>), kdy budu moci zavolat funkci např. takhle:
+
+std::vector<int> cisla1 = ...;
+std::array<int, 10> cisla2 = ...;
+bool result = Any_Of_Contains(10, cisla1, cisla2);
+
+Samozřejmě klidně se čtyřmi, pěti, šesti kontejnery, tj. nahrává to na variadické šablony.
+
+2) funkce pro výpis parametrů obohacený uvozovkami - tady si vyzkoušejte fold expressions pro řešení "na jednu řádku"
+Quoted_Print("aaa", 5, 8, 5.5, "bbb", 55)
+vypíše
+"aaa" "5" "8" "5.5" "bbb" "55"

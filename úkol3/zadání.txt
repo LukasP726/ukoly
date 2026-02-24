@@ -1,0 +1,24 @@
+Dobrý večer, duplikuji zadání bonusové úlohy:
+
+1) Vytvořit třídu Vector2D (matematika, vektor o dvou souřadnicích)
+
+Vector2D a(1, 2);
+Vector2D b(3, -1);
+
+
+2) definujte operatory pro sčítání a odčítání
+
+Vector2D c = a + b;
+
+
+3) definujte operátor compound addition +=
+
+a += b;
+
+
+4) definujte operátor násobení skalárem
+
+a = a * 5.0;
+
+
+5) demonstrujte každou z implementací alespoň jedním příkladem

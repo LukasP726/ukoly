@@ -1,0 +1,7 @@
+# ninja log v6
+4	108	7860699126660370	CMakeFiles/ukol2.dir/main.cpp.obj.ddi	8172cc573646b7ae
+109	165	7860699128210789	CMakeFiles/ukol2.dir/CXX.dd	dc66a1461bbdf4f4
+109	165	7860699128210789	CMakeFiles/ukol2.dir/CXXModules.json	dc66a1461bbdf4f4
+109	165	7860699128210789	CMakeFiles/ukol2.dir/main.cpp.obj.modmap	dc66a1461bbdf4f4
+172	805	7860699128350841	CMakeFiles/ukol2.dir/main.cpp.obj	f0ca96f9abb7aa4b
+805	1059	7860699134678536	ukol2.exe	8f976d7f9ccf4baf

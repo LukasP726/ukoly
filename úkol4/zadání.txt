@@ -1,0 +1,3 @@
+Dobrý večer, opět jen duplikuji zadání úkolu.
+Vše je uvedeno v archivu: https://home.zcu.cz/~ublm/files/cpp/04/04.zip v main.cpp a analyzer.cpp,
+kam budete doimplementovávat metody dle popisu. U toho sloupcového průměru zkuste chunks z std::views.
